@@ -1,0 +1,5 @@
+{
+  "name": "texte-olive",
+  "owner": { "name": "demy974" },
+  "plugins": [{ "name": "texte-olive", "source": "./" }]
+}
